@@ -1,6 +1,6 @@
 # Pricelo — Tunisia price comparator (P0)
 
-Gaming-first MVP: scrape Tunisianet + Scoop Gaming → Postgres → Next.js compare + price history.
+
 
 ## Quickstart
 
