@@ -1,0 +1,17 @@
+# env / secrets
+.env
+web/.env
+*.env
+!.env.example
+
+# deps / build
+node_modules/
+.next/
+__pycache__/
+*.pyc
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
